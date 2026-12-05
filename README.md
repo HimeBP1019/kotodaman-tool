@@ -54,8 +54,7 @@
 
 -  APK封装  
   
-  https:://github.com/shiaho777/web-to-app
-
+  https://github.com/shiaho777/web-to-app
 
 ## 申明
 
